@@ -7,8 +7,8 @@ struct ReplaceRelease
 				tex->resourceView->Release();
 			if (tex->texture) 
 				tex->texture->Release();
-			if (tex->resourceView)
-				tex->resourceView->Release();
+			if (tex->UAV)
+				tex->UAV->Release();
 
 			REL::Relocation<void (void*, int)> NiMemFee{ RELOCATION_ID(102158, 109588) };
 			NiMemFee(tex, 0x28);
