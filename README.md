@@ -1,6 +1,10 @@
-# CommonLibSSE-NG Plugin Template
+# GOG and 1.7 Memory Leak Fix
 
-This is a basic plugin template using CommonLibSSE-NG.
+An SKSE plugin for Skyrim Special Edition. GOG 1.6.1179 and Steam 1.7.99 and 1.7.104 keep textures in memory after you travel away from them. This plugin replaces the game's texture unloading code with the code the other versions use.
+
+Download: https://www.nexusmods.com/skyrimspecialedition/mods/169302
+
+To use it you need [SKSE](https://skse.silverlock.org) and [Address Library](https://www.nexusmods.com/skyrimspecialedition/mods/32444).
 
 ### Requirements
 * [XMake](https://xmake.io) [2.8.2+]
@@ -8,8 +12,8 @@ This is a basic plugin template using CommonLibSSE-NG.
 
 ## Getting Started
 ```bat
-git clone --recurse-submodules https://github.com/libxse/commonlibsse-ng-template
-cd commonlibsse-ng-template
+git clone --recurse-submodules https://github.com/DwemerEngineer/GOG-Leak-Fix
+cd GOG-Leak-Fix
 ```
 
 ### Build
@@ -41,6 +45,3 @@ If you want to upgrade the project's dependencies, run the following commands:
 xmake repo --update
 xmake require --upgrade
 ```
-
-## Documentation
-Please refer to the [Wiki](../../wiki/Home) for more advanced topics.
